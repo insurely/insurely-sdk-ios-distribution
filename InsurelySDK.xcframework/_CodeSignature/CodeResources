@@ -10,15 +10,15 @@
 		</data>
 		<key>ios-arm64/InsurelySDK.framework/Info.plist</key>
 		<data>
-		0/+tyhBidY83m0sfGlQULITW6cg=
+		Ccg6OYGUL5TZ0X+6yCVISd/nmHk=
 		</data>
 		<key>ios-arm64/InsurelySDK.framework/InsurelySDK</key>
 		<data>
-		TZrFKAR+8v29I4+kKZTZGWXVtsA=
+		LBSGew2U4DH93ekvnK8RtC4IcZk=
 		</data>
 		<key>ios-arm64/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		jyYnChQNED6+kBiFblZPXejoOZE=
+		q2NzuyxeM0Ntvzx0o5ZH4fDlOt4=
 		</data>
 		<key>ios-arm64/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,15 +46,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Info.plist</key>
 		<data>
-		Hkm7JjIHHcVChMRuq2vzJ/4Pv70=
+		AIUsP85XjxTgPG4xaF1VsjKFZCc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/InsurelySDK</key>
 		<data>
-		POsdqq/dfb9OjhXJJVkFBrafhGU=
+		xiRhDOYvDn/g4eFsWK8CtBP75FE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		jyYnChQNED6+kBiFblZPXejoOZE=
+		q2NzuyxeM0Ntvzx0o5ZH4fDlOt4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		jyYnChQNED6+kBiFblZPXejoOZE=
+		q2NzuyxeM0Ntvzx0o5ZH4fDlOt4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,21 +106,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pDRN4qGxOBM0q/5szin4S8QZSGjixrGthAarQxe2a1s=
+			XU1v+1b/RRVMJtA5XLWy+uBFwB8/WKaC9sLrM+YBnAA=
 			</data>
 		</dict>
 		<key>ios-arm64/InsurelySDK.framework/InsurelySDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Yidl+7SIaFK3fP+AA2aS3cY9VS12Qv80vkCkMTMvN0=
+			CBkITm/LVIDIqdHkusXq/slDTooVVjzmbaulfGRSH8s=
 			</data>
 		</dict>
 		<key>ios-arm64/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TBxbTcds/M9AUBT6iOLngOqAS/gL/OnI3QJZHQIEKZc=
+			qlXAYwbfeazSSvVXYMI2Wpg59cNprvYGCT+1Qbx5gK0=
 			</data>
 		</dict>
 		<key>ios-arm64/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -169,21 +169,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			USqfyG9nrgyoDjGieGs/X0hjYu6Qj1PU8l5JwE+SehM=
+			DI2AmLIDS727dHT92wuTgLUjnVMCva9JUqjCJnPG274=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/InsurelySDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n3t4frd54naOFO9IlMo06b2pumd6ZMSfnAf+VOtWygo=
+			udfgVbR9BkU9VwMbSkLqit9gZ7xj80xTH3C23ducyg8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TBxbTcds/M9AUBT6iOLngOqAS/gL/OnI3QJZHQIEKZc=
+			qlXAYwbfeazSSvVXYMI2Wpg59cNprvYGCT+1Qbx5gK0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -211,7 +211,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TBxbTcds/M9AUBT6iOLngOqAS/gL/OnI3QJZHQIEKZc=
+			qlXAYwbfeazSSvVXYMI2Wpg59cNprvYGCT+1Qbx5gK0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/InsurelySDK.framework/Modules/InsurelySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>

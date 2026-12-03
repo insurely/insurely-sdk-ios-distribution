@@ -21328,6 +21328,27 @@
       "value": "\"sdk\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Web View\/Configuration\/Bootstrapper.swift",
+      "kind": "StringLiteral",
+      "offset": 1403,
+      "length": 24,
+      "value": "\"__insurelyBlocksOrigin\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Web View\/Configuration\/Bootstrapper.swift",
+      "kind": "StringLiteral",
+      "offset": 1656,
+      "length": 59,
+      "value": "\"window.location.origin === window.\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Web View\/Configuration\/Bootstrapper.swift",
+      "kind": "StringLiteral",
+      "offset": 1714,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
       "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Prepopulation\/Prefill\/InsurelyPrefill+DataAggregation.swift",
       "kind": "BooleanLiteral",
       "offset": 1129,
