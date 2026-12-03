@@ -1703,10 +1703,12 @@
             "usr": "s:11InsurelySDK0A13ConfigurationV15showCloseButtonSbSgvp",
             "mangledName": "$s11InsurelySDK0A13ConfigurationV15showCloseButtonSbSgvp",
             "moduleName": "InsurelySDK",
+            "deprecated": true,
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
               "AccessControl",
+              "Available",
               "RawDocComment"
             ],
             "hasStorage": true,
@@ -1785,7 +1787,11 @@
                 "usr": "s:11InsurelySDK0A13ConfigurationV15showCloseButtonSbSgvM",
                 "mangledName": "$s11InsurelySDK0A13ConfigurationV15showCloseButtonSbSgvM",
                 "moduleName": "InsurelySDK",
+                "deprecated": true,
                 "implicit": true,
+                "declAttributes": [
+                  "Available"
+                ],
                 "accessorKind": "_modify"
               }
             ]
@@ -2570,7 +2576,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(customerId:configName:agent:showCloseButton:showBackButton:language:customization:themeMode:dataAggregation:authToken:)",
+            "printedName": "init(customerId:configName:agent:showBackButton:language:customization:themeMode:dataAggregation:authToken:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -2610,6 +2616,379 @@
                   }
                 ],
                 "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Language?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Language",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.Language",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV8LanguageO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Customization?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Customization",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.Customization",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV13CustomizationV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.ThemeMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ThemeMode",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.ThemeMode",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV9ThemeModeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.DataAggregation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataAggregation",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.DataAggregation",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV15DataAggregationV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11InsurelySDK0A13ConfigurationV10customerId10configName5agent14showBackButton8language13customization9themeMode15dataAggregation9authTokenACSS_SSAC5AgentVSbSgAC8LanguageOSgAC13CustomizationVSgAC05ThemeO0OSgAC04DataQ0VSgSSSgtcfc",
+            "mangledName": "$s11InsurelySDK0A13ConfigurationV10customerId10configName5agent14showBackButton8language13customization9themeMode15dataAggregation9authTokenACSS_SSAC5AgentVSbSgAC8LanguageOSgAC13CustomizationVSgAC05ThemeO0OSgAC04DataQ0VSgSSSgtcfc",
+            "moduleName": "InsurelySDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(resumeCode:agent:showBackButton:language:customization:themeMode:dataAggregation:authToken:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "InsurelyConfiguration",
+                "printedName": "InsurelySDK.InsurelyConfiguration",
+                "usr": "s:11InsurelySDK0A13ConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Agent",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Agent",
+                "hasDefaultArg": true,
+                "usr": "s:11InsurelySDK0A13ConfigurationV5AgentV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Language?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Language",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.Language",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV8LanguageO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Customization?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Customization",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.Customization",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV13CustomizationV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.ThemeMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ThemeMode",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.ThemeMode",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV9ThemeModeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.DataAggregation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataAggregation",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.DataAggregation",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV15DataAggregationV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11InsurelySDK0A13ConfigurationV10resumeCode5agent14showBackButton8language13customization9themeMode15dataAggregation9authTokenACSS_AC5AgentVSbSgAC8LanguageOSgAC13CustomizationVSgAC05ThemeM0OSgAC04DataO0VSgSSSgtcfc",
+            "mangledName": "$s11InsurelySDK0A13ConfigurationV10resumeCode5agent14showBackButton8language13customization9themeMode15dataAggregation9authTokenACSS_AC5AgentVSbSgAC8LanguageOSgAC13CustomizationVSgAC05ThemeM0OSgAC04DataO0VSgSSSgtcfc",
+            "moduleName": "InsurelySDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(agent:showBackButton:language:customization:themeMode:dataAggregation:authToken:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "InsurelyConfiguration",
+                "printedName": "InsurelySDK.InsurelyConfiguration",
+                "usr": "s:11InsurelySDK0A13ConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Agent",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Agent",
+                "hasDefaultArg": true,
+                "usr": "s:11InsurelySDK0A13ConfigurationV5AgentV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Language?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Language",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.Language",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV8LanguageO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Customization?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Customization",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.Customization",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV13CustomizationV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.ThemeMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ThemeMode",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.ThemeMode",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV9ThemeModeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "InsurelySDK.InsurelyConfiguration.DataAggregation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataAggregation",
+                    "printedName": "InsurelySDK.InsurelyConfiguration.DataAggregation",
+                    "usr": "s:11InsurelySDK0A13ConfigurationV15DataAggregationV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11InsurelySDK0A13ConfigurationV5agent14showBackButton8language13customization9themeMode15dataAggregation9authTokenA2C5AgentV_SbSgAC8LanguageOSgAC13CustomizationVSgAC05ThemeK0OSgAC04DataM0VSgSSSgtcfc",
+            "mangledName": "$s11InsurelySDK0A13ConfigurationV5agent14showBackButton8language13customization9themeMode15dataAggregation9authTokenA2C5AgentV_SbSgAC8LanguageOSgAC13CustomizationVSgAC05ThemeK0OSgAC04DataM0VSgSSSgtcfc",
+            "moduleName": "InsurelySDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(customerId:configName:agent:showCloseButton:showBackButton:language:customization:themeMode:dataAggregation:authToken:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "InsurelyConfiguration",
+                "printedName": "InsurelySDK.InsurelyConfiguration",
+                "usr": "s:11InsurelySDK0A13ConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Agent",
+                "printedName": "InsurelySDK.InsurelyConfiguration.Agent",
+                "hasDefaultArg": true,
+                "usr": "s:11InsurelySDK0A13ConfigurationV5AgentV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
                 "usr": "s:Sq"
               },
               {
@@ -2707,8 +3086,10 @@
             "usr": "s:11InsurelySDK0A13ConfigurationV10customerId10configName5agent15showCloseButton0i4BackK08language13customization9themeMode15dataAggregation9authTokenACSS_SSAC5AgentVSbSgApC8LanguageOSgAC13CustomizationVSgAC05ThemeP0OSgAC04DataR0VSgSSSgtcfc",
             "mangledName": "$s11InsurelySDK0A13ConfigurationV10customerId10configName5agent15showCloseButton0i4BackK08language13customization9themeMode15dataAggregation9authTokenACSS_SSAC5AgentVSbSgApC8LanguageOSgAC13CustomizationVSgAC05ThemeP0OSgAC04DataR0VSgSSSgtcfc",
             "moduleName": "InsurelySDK",
+            "deprecated": true,
             "declAttributes": [
               "AccessControl",
+              "Available",
               "RawDocComment"
             ],
             "init_kind": "Designated"
@@ -2749,7 +3130,6 @@
                     "usr": "s:Sb"
                   }
                 ],
-                "hasDefaultArg": true,
                 "usr": "s:Sq"
               },
               {
@@ -2847,8 +3227,10 @@
             "usr": "s:11InsurelySDK0A13ConfigurationV10resumeCode5agent15showCloseButton0g4BackI08language13customization9themeMode15dataAggregation9authTokenACSS_AC5AgentVSbSgAoC8LanguageOSgAC13CustomizationVSgAC05ThemeN0OSgAC04DataP0VSgSSSgtcfc",
             "mangledName": "$s11InsurelySDK0A13ConfigurationV10resumeCode5agent15showCloseButton0g4BackI08language13customization9themeMode15dataAggregation9authTokenACSS_AC5AgentVSbSgAoC8LanguageOSgAC13CustomizationVSgAC05ThemeN0OSgAC04DataP0VSgSSSgtcfc",
             "moduleName": "InsurelySDK",
+            "deprecated": true,
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "Available"
             ],
             "init_kind": "Designated"
           },
@@ -2882,7 +3264,6 @@
                     "usr": "s:Sb"
                   }
                 ],
-                "hasDefaultArg": true,
                 "usr": "s:Sq"
               },
               {
@@ -2980,9 +3361,10 @@
             "usr": "s:11InsurelySDK0A13ConfigurationV5agent15showCloseButton0e4BackG08language13customization9themeMode15dataAggregation9authTokenA2C5AgentV_SbSgAnC8LanguageOSgAC13CustomizationVSgAC05ThemeL0OSgAC04DataN0VSgSSSgtcfc",
             "mangledName": "$s11InsurelySDK0A13ConfigurationV5agent15showCloseButton0e4BackG08language13customization9themeMode15dataAggregation9authTokenA2C5AgentV_SbSgAnC8LanguageOSgAC13CustomizationVSgAC05ThemeL0OSgAC04DataN0VSgSSSgtcfc",
             "moduleName": "InsurelySDK",
+            "deprecated": true,
             "declAttributes": [
               "AccessControl",
-              "RawDocComment"
+              "Available"
             ],
             "init_kind": "Designated"
           },

@@ -80,6 +80,7 @@ public struct InsurelyConfiguration : Swift.Codable {
   public var configName: Swift.String?
   public var resumeCode: Swift.String?
   public var agent: InsurelySDK.InsurelyConfiguration.Agent?
+  @available(*, deprecated, message: "Has no effect, and will be removed. Blocks doesn't show a close button.")
   public var showCloseButton: Swift.Bool?
   public var showBackButton: Swift.Bool?
   public var language: InsurelySDK.InsurelyConfiguration.Language?
@@ -88,9 +89,15 @@ public struct InsurelyConfiguration : Swift.Codable {
   public var dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation?
   public var showResumeInput: Swift.Bool?
   public var authToken: Swift.String?
-  public init(customerId: Swift.String, configName: Swift.String, agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showCloseButton: Swift.Bool? = nil, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
-  public init(resumeCode: Swift.String, agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showCloseButton: Swift.Bool? = nil, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
-  public init(agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showCloseButton: Swift.Bool? = nil, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
+  public init(customerId: Swift.String, configName: Swift.String, agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
+  public init(resumeCode: Swift.String, agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
+  public init(agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
+  @available(*, deprecated, message: "showCloseButton has no effect. Leave it out.")
+  public init(customerId: Swift.String, configName: Swift.String, agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showCloseButton: Swift.Bool?, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
+  @available(*, deprecated, message: "showCloseButton has no effect. Leave it out.")
+  public init(resumeCode: Swift.String, agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showCloseButton: Swift.Bool?, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
+  @available(*, deprecated, message: "showCloseButton has no effect. Leave it out.")
+  public init(agent: InsurelySDK.InsurelyConfiguration.Agent = .sdk, showCloseButton: Swift.Bool?, showBackButton: Swift.Bool? = nil, language: InsurelySDK.InsurelyConfiguration.Language? = nil, customization: InsurelySDK.InsurelyConfiguration.Customization? = nil, themeMode: InsurelySDK.InsurelyConfiguration.ThemeMode? = nil, dataAggregation: InsurelySDK.InsurelyConfiguration.DataAggregation? = nil, authToken: Swift.String? = nil)
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
