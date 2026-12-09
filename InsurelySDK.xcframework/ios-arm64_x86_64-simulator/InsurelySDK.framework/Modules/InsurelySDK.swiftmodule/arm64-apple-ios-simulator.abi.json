@@ -15165,6 +15165,34 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "InsurelySDK"
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "InsurelySDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "InsurelySDK"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "InsurelySDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "InsurelySDK",
         "declAttributes": [
           "RawDocComment"
@@ -21536,6 +21564,27 @@
       "offset": 209,
       "length": 12,
       "value": "\"APP_LOADED\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Web View\/WebView.swift",
+      "kind": "Array",
+      "offset": 3747,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Web View\/NewWindow.swift",
+      "kind": "Array",
+      "offset": 1638,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Web View\/NewWindow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1669,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/insurely-sdk-ios\/insurely-sdk-ios\/Sources\/InsurelySDK\/Web Message Bridge\/Messages\/PageViewEvent.swift",
